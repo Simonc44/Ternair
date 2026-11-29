@@ -6,35 +6,35 @@
     "seq_len": 128,
     "device": "cpu",
     "tokenizer": "char-256",
-    "date": "2026-11-22T11:02:30"
+    "date": "2026-11-29T11:47:45"
   },
   "models": {
     "Ternair (ternary)": {
-      "perplexity": 12.6109,
+      "perplexity": 13.097,
       "num_tokens": 39870,
       "size_mib": 0.79,
-      "tokens_per_sec": 485.85,
+      "tokens_per_sec": 278.5,
       "params": 2809184
     },
     "FP16 baseline": {
-      "perplexity": 23.3813,
+      "perplexity": 23.3724,
       "num_tokens": 39870,
       "size_mib": 26.35,
-      "tokens_per_sec": 4766.37,
+      "tokens_per_sec": 4845.7,
       "params": 6908416
     },
     "ternair": {
-      "perplexity": 12.6109,
+      "perplexity": 13.097,
       "num_tokens": 39870,
       "size_mib": 0.79,
-      "tokens_per_sec": 485.85,
+      "tokens_per_sec": 278.5,
       "params": 2809184
     },
     "fp16": {
-      "perplexity": 23.3813,
+      "perplexity": 23.3724,
       "num_tokens": 39870,
       "size_mib": 26.35,
-      "tokens_per_sec": 4766.37,
+      "tokens_per_sec": 4845.7,
       "params": 6908416
     }
   }
