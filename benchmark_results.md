@@ -4,14 +4,14 @@
 > Tokenizer: char-256  
 > Training steps: 500  
 > Device: cpu  
-> Date: 2026-11-29T11:47:45
+> Date: 2026-12-06T11:43:24
 
 | Model | PPL (WikiText-2 test) | Size (MiB) | Tokens/sec |
 |-------|---------------------|------------|------------|
-| Ternair (ternary) | 13.10 | 0.8 | 278.5 |
-| FP16 baseline | 23.37 | 26.4 | 4845.7 |
+| Ternair (ternary) | 13.55 | 0.8 | 432.8 |
+| FP16 baseline | 23.39 | 26.4 | 3665.2 |
 
 **Summary:**
-- PPL overhead vs FP16: -10.28 (-44.0%)
+- PPL overhead vs FP16: -9.84 (-42.1%)
 - Size compression: 33.4×
-- Speed ratio: 0.06×
+- Speed ratio: 0.12×
